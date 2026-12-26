@@ -612,6 +612,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [YC-Radar](https://github.com/R7lab/yc-radar) | Search 6,425+ YC startups, cohort analytics, founder LinkedIn/X & open jobs | Python |
 | [zodiak.info.pl](https://zodiak.info.pl/dla-ai)                                                                                                  | Astrology from astronomy: birth charts, transits, synastry, Vedic chart          | Remote            |
 | [ZoneIA](https://zoneia.fr/llms.txt)                                                                                                             | Search a French-language directory of 480+ AI tools and read each tool's page    | Remote            |
+| [TradesJobs.Now](https://tradesjobs.now/job-feed) | US skilled trades jobs from employer career pages, BLS wages, and 51-state license reciprocity (12 tools, no auth) | Remote |
 
 ### Communication
 
